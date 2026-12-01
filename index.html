@@ -138,6 +138,12 @@
     <div class="map-layout">
       <div class="card">
         <div class="bar">
+          <div class="grp" id="hexBtns">
+            <button class="btn hex active" data-hex="pop">Зоны: Жители</button>
+            <button class="btn price" data-hex="rent">Аренда ($)</button>
+            <button class="btn hex" data-hex="score">Потенциал</button>
+            <button class="btn hex" data-hex="off">Без заливки</button>
+          </div>
           <div class="grp" id="modeBtns">
             <button class="btn ped active" data-mode="ped">Пешеходы</button>
             <button class="btn" data-mode="car">Авто</button>
@@ -146,12 +152,6 @@
             <button class="btn" data-slot="morning">Утро</button>
             <button class="btn" data-slot="day">День</button>
             <button class="btn active" data-slot="evening">Вечер</button>
-          </div>
-          <div class="grp" id="hexBtns">
-            <button class="btn price active" data-hex="rent">Зоны: Аренда ($)</button>
-            <button class="btn hex" data-hex="score">Потенциал</button>
-            <button class="btn hex" data-hex="pop">Жители</button>
-            <button class="btn hex" data-hex="off">Без заливки</button>
           </div>
         </div>
         <div class="bar" style="justify-content:space-between">
@@ -536,7 +536,7 @@ const BASEMAPS = {
 const state = {
   lat: 41.305, lon: 69.268, zoom: 12.1,
   basemap: "osm", baseAlpha: 0.85, trafAlpha: 0.82,
-  mode: "ped", slot: "evening", hexMode: "rent",
+  mode: "ped", slot: "evening", hexMode: "pop",
   ovLegion: true, ovAlcComp: true, ovDistrib: true, ovStores: false, ovWs: true, ovTraffic: true, ovMetro: true, ovDistricts: true,
 };
 const TILE_SIZE = 256;
