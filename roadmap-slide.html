@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>План запуска геоаналитики «Легион» (Ташкент) — 1 слайд</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --slide: #ffffff;
+    --ink: #0f172a;
+    --muted: #475569;
+    --line: #cbd5e1;
+    --soft: #f8fafc;
+    --blue: #1d4ed8;
+    --blue-bg: #eff6ff;
+    --rose: #be123c;
+    --rose-bg: #fff1f2;
+    --green: #047857;
+    --green-bg: #ecfdf5;
+    --amber: #b45309;
+    --amber-bg: #fffbeb;
+    --purple: #6d28d9;
+    --purple-bg: #f5f3ff;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .toolbar {
+    width: 100%;
+    max-width: 1560px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .tbtn {
+    background: #0f172a;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .tbtn.sec { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+  .tbtn:hover { opacity: 0.9; }
+
+  .slide {
+    width: 100%;
+    max-width: 1560px;
+    background: var(--slide);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 22px 16px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  }
+
+  /* Header */
+  .hdr {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 2px solid #0f172a;
+    padding-bottom: 9px;
+    margin-bottom: 11px;
+    gap: 14px;
+  }
+  .hdr-left h1 {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    line-height: 1.18;
+  }
+  .hdr-left p {
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-top: 3px;
+  }
+  .hdr-pills {
+    display: flex;
+    gap: 6px;
+    flex-shrink: 0;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  .pill {
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 4px 9px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    white-space: nowrap;
+  }
+  .pill-rose { background: var(--rose-bg); color: var(--rose); border-color: #fecdd3; }
+  .pill-blue { background: var(--blue-bg); color: var(--blue); border-color: #bfdbfe; }
+  .pill-green { background: var(--green-bg); color: var(--green); border-color: #a7f3d0; }
+
+  /* Section titles */
+  .sec-lbl {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 7px;
+  }
+  .sec-lbl h2 {
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--blue);
+  }
+  .sec-lbl span {
+    font-size: 10.5px;
+    color: var(--muted);
+  }
+
+  /* 6-Step horizontal grid */
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  @media (max-width: 1150px) { .steps { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 720px) { .steps { grid-template-columns: 1fr; } }
+
+  .st {
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--blue);
+    border-radius: 9px;
+    background: var(--soft);
+    padding: 8px 9px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .st.s2 { border-top-color: #0284c7; }
+  .st.s3 { border-top-color: var(--rose); }
+  .st.s4 { border-top-color: var(--amber); }
+  .st.s5 { border-top-color: var(--green); }
+  .st.s6 { border-top-color: var(--purple); }
+
+  .st-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4px;
+  }
+  .st-num {
+    font-size: 9.5px;
+    font-weight: 800;
+    color: #fff;
+    background: #0f172a;
+    padding: 1.5px 6px;
+    border-radius: 4px;
+    letter-spacing: 0.03em;
+  }
+  .st-time {
+    font-size: 9.5px;
+    font-weight: 700;
+    color: var(--blue);
+  }
+  .st-title {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--ink);
+    line-height: 1.2;
+  }
+  .kv {
+    font-size: 10px;
+    line-height: 1.32;
+    color: #334155;
+  }
+  .kv b {
+    display: inline;
+    color: var(--ink);
+    font-weight: 700;
+  }
+  .kv-res {
+    background: #ffffff;
+    border: 1px solid #dbeafe;
+    border-left: 2.5px solid var(--blue);
+    border-radius: 5px;
+    padding: 4px 6px;
+    font-size: 9.8px;
+    line-height: 1.3;
+    color: var(--ink);
+  }
+  .st.s3 .kv-res { border-left-color: var(--rose); border-color: #fecdd3; }
+  .st.s5 .kv-res { border-left-color: var(--green); border-color: #a7f3d0; }
+
+  /* Phase 2 strip (Step 7) */
+  .phase2 {
+    background: linear-gradient(90deg, #fff1f2 0%, #f8fafc 45%, #eff6ff 100%);
+    border: 1px solid #fecdd3;
+    border-left: 4px solid var(--rose);
+    border-radius: 8px;
+    padding: 7px 11px;
+    display: grid;
+    grid-template-columns: 230px 1.2fr 1fr 0.9fr;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 10.2px;
+    line-height: 1.3;
+  }
+  @media (max-width: 1000px) { .phase2 { grid-template-columns: 1fr; } }
+  .p2-title { font-size: 11.2px; font-weight: 800; color: var(--rose); }
+  .p2-sub { font-size: 9.8px; color: var(--muted); }
+
+  /* Providers Table */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 10.3px;
+    line-height: 1.3;
+  }
+  thead th {
+    background: #0f172a;
+    color: #fff;
+    text-align: left;
+    padding: 6px 8px;
+    font-size: 9.8px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+  thead th:first-child { border-radius: 6px 0 0 0; }
+  thead th:last-child { border-radius: 0 6px 0 0; }
+  tbody td {
+    padding: 5.5px 8px;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: top;
+    color: #1e293b;
+  }
+  tbody tr:nth-child(even) td { background: #f8fafc; }
+  .prov-name { font-weight: 800; color: var(--ink); white-space: nowrap; }
+  .prov-sub { font-size: 9.3px; color: var(--muted); display: block; font-weight: 500; }
+
+  .tag {
+    display: inline-block;
+    padding: 2px 7px;
+    border-radius: 999px;
+    font-size: 9.3px;
+    font-weight: 800;
+    white-space: nowrap;
+  }
+  .tag-req { background: var(--green-bg); color: var(--green); border: 1px solid #a7f3d0; }
+  .tag-opt { background: var(--amber-bg); color: var(--amber); border: 1px solid #fde68a; }
+  .tag-hyb { background: var(--blue-bg); color: var(--blue); border: 1px solid #bfdbfe; }
+  .tag-no { background: var(--rose-bg); color: var(--rose); border: 1px solid #fecdd3; }
+
+  .foot {
+    margin-top: 8px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 9.5px;
+    color: var(--muted);
+    border-top: 1px solid #e2e8f0;
+    padding-top: 6px;
+  }
+
+  @media print {
+    @page { size: A4 landscape; margin: 6mm; }
+    body { background: #fff; padding: 0; }
+    .toolbar { display: none !important; }
+    .slide { border: none; box-shadow: none; padding: 4px 6px; max-width: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <div><b>Формат 16:9 (1 слайд)</b> · оптимизирован под экран, демонстрацию и экспорт в PDF (Ctrl+P → Альбомная)</div>
+  <div style="display:flex;gap:8px">
+    <a class="tbtn sec" href="index.html">← Вернуться в интерактивный портал</a>
+    <button class="tbtn" onclick="window.print()">Печать / Сохранить PDF</button>
+  </div>
+</div>
+
+<div class="slide">
+  <!-- HEADER -->
+  <div class="hdr">
+    <div class="hdr-left">
+      <h1>Дорожная карта геоаналитики «Легион» (Ташкент): от Long-List до продуктивного портала и прогноза выручки</h1>
+      <p>Поэтапный запуск без лишних закупок: сначала максимум из открытых данных и базы сети, затем минимальный пилот-пакет провайдеров и проверка на реальных кассах (Leave-One-Store-Out)</p>
+    </div>
+    <div class="hdr-pills">
+      <span class="pill pill-rose">Цель: 5–10 лучших точек + портал</span>
+      <span class="pill pill-blue">Пилот: 6 нед. · Продуктив: 10 нед.</span>
+      <span class="pill pill-green">Старт: база v3.3 (AUC 0.850)</span>
+    </div>
+  </div>
+
+  <!-- PART 1: STEP-BY-STEP PLAN -->
+  <div class="sec-lbl">
+    <h2>1. Пошаговый план расчёта, результаты, входы и вовлекаемые ресурсы</h2>
+    <span>Шаги 1–6 — основной контур выбора локаций · Шаг 7 — следующая фаза (финмодель)</span>
+  </div>
+
+  <div class="steps">
+    <!-- STEP 1 -->
+    <div class="st s1">
+      <div class="st-head"><span class="st-num">ШАГ 1</span><span class="st-time">Недели 1–2</span></div>
+      <div class="st-title">Первые данные и Long-List</div>
+      <div class="kv"><b>Делаем:</b> сводим открытую модель v3.3 с полной базой 130+ точек «Легиона» и конкурентами по 3 сценариям (0 Лег. / ≤2 Лег. и ≤2 конк. / Захват доли).</div>
+      <div class="kv-res"><b>Результат:</b> рабочий <b>Long-List (30–50 зон H3)</b> для точечного обогащения.</div>
+      <div class="kv"><b>Данные:</b> OSM, WorldPop, stat.uz, OLX/Uybor + реестр точек «Легиона» и конкурентов.</div>
+      <div class="kv"><b>Ресурсы:</b> Геоаналитик (1) · от «Легиона»: Развитие (выгрузка точек, 2 ч).</div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="st s2">
+      <div class="st-head"><span class="st-num">ШАГ 2</span><span class="st-time">Недели 2–3</span></div>
+      <div class="st-title">Закупка мин. пакета и калибровка</div>
+      <div class="kv"><b>Делаем:</b> получаем КП и выгрузки 2ГИС, Uzcard и телекома (30–50 H3); калибруем трафик v3 без «людей с кликерами» — по телекому + видео с камер 10–15 «Легионов».</div>
+      <div class="kv-res"><b>Результат:</b> единая витрина <b>H3 res-9 (175 м)</b> + откалиброванный трафик.</div>
+      <div class="kv"><b>Данные:</b> 2ГИС (3 табл.), Uzcard (H3), Beeline/Ucell (30–50 H3), 2 дня камер сети.</div>
+      <div class="kv"><b>Ресурсы:</b> Data Eng (1), Геоаналитик (1) · от «Легиона»: Закупки/Юрист, ИТ (доступ к камерам).</div>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="st s3">
+      <div class="st-head"><span class="st-num">ШАГ 3</span><span class="st-time">Недели 4–5</span></div>
+      <div class="st-title">Боевой расчёт и Short-List</div>
+      <div class="kv"><b>Делаем:</b> обучаем скоринг «сильные vs слабые точки» по кассе сети; слепой тест <i>Leave-One-Store-Out</i>; отсекаем стоп-зоны (школы, вузы, мечети).</div>
+      <div class="kv-res"><b>Результат:</b> <b>Short-List 5–10 локаций</b> с аналогами («похожа на ваши X и Y») + отчёт точности MAPE.</div>
+      <div class="kv"><b>Данные:</b> витрина Шага 2 + факт выручки/чеков по часам 75+ «Легионов» за 6–12 мес.</div>
+      <div class="kv"><b>Ресурсы:</b> ML/Геоаналитик (1) · от «Легиона»: Фин/BI-аналитик (выгрузка кассы).</div>
+    </div>
+
+    <!-- STEP 4 -->
+    <div class="st s4">
+      <div class="st-head"><span class="st-num">ШАГ 4</span><span class="st-time">Неделя 6</span></div>
+      <div class="st-title">Круг согласования и выезды</div>
+      <div class="kv"><b>Делаем:</b> разбор Short-List, выезды на 5–10 финалистов, проверка фасадов, 1-й линии, парковки, реальных ставок аренды от брокеров и стоп-расстояний.</div>
+      <div class="kv-res"><b>Результат:</b> утверждённый <b>список адресов в работу</b> + финальный чек-лист критериев.</div>
+      <div class="kv"><b>Данные:</b> карточки Short-List, коммерческие предложения брокеров, фото-аудит.</div>
+      <div class="kv"><b>Ресурсы:</b> от «Легиона»: Директор по развитию, Коммерция, СБ/Юрист (3–4 дня выездов).</div>
+    </div>
+
+    <!-- STEP 5 -->
+    <div class="st s5">
+      <div class="st-head"><span class="st-num">ШАГ 5</span><span class="st-time">Недели 7–10</span></div>
+      <div class="st-title">Продуктивный веб-портал</div>
+      <div class="kv"><b>Делаем:</b> переносим модель в закрытый веб-сервис (логин, БД H3 res-9): ввод адреса брокера → авто-карточка PDF/Excel за 10 сек + воронка помещений + B2B HoReCa.</div>
+      <div class="kv-res"><b>Результат:</b> <b>рабочий инструмент развития</b> (скор, 2ГИС, Uzcard, переток, авто-проверка школ/мечетей).</div>
+      <div class="kv"><b>Данные:</b> боевая БД Шагов 2–3, шаблоны карточек и статусов воронки.</div>
+      <div class="kv"><b>Ресурсы:</b> Full-stack (1), Data Eng (0.5) · от «Легиона»: ИТ (домен/доступ), Развитие (приёмка).</div>
+    </div>
+
+    <!-- STEP 6 -->
+    <div class="st s6">
+      <div class="st-head"><span class="st-num">ШАГ 6</span><span class="st-time">После запуска</span></div>
+      <div class="st-title">Регулярные выгрузки (SLA)</div>
+      <div class="kv"><b>Делаем:</b> ставим авто-обновление слоёв и ежеквартальную перекалибровку весов модели по факту новых открытий сети.</div>
+      <div class="kv-res"><b>Результат:</b> <b>живая актуальная карта</b> (новые ЖК, конкуренты, сдвиги аренды и спроса).</div>
+      <div class="kv"><b>Данные:</b> 2ГИС и Uzcard (1 раз/кв.), OLX аренда (1 раз/мес.), касса сети (ежемесячно).</div>
+      <div class="kv"><b>Ресурсы:</b> Поддержка Data Eng (~4 ч/мес.) · от «Легиона»: владелец продукта (Развитие).</div>
+    </div>
+  </div>
+
+  <!-- STEP 7 / PHASE 2 -->
+  <div class="phase2">
+    <div>
+      <div class="p2-title">ШАГ 7 · ФАЗА 2 (после валидации пилота)</div>
+      <div class="p2-sub">Прогноз выручки для фин/инвесткомитета</div>
+    </div>
+    <div><b>Что делаем:</b> добавляем параметры конкретного помещения (торговая площадь м², витрина, парковка, ставка аренды) → строим финмодель прогноза выручки и каннибализации ближайших «Легионов».</div>
+    <div><b>Результат:</b> прогноз выручки в сумах (<b>±12–18%</b>), P&amp;L точки и срок окупаемости (<b>Payback</b>) на инвесткомитет.</div>
+    <div><b>Данные и ресурсы:</b> параметры помещений + P&amp;L действующей сети · ML-аналитик + Финансовый блок «Легиона».</div>
+  </div>
+
+  <!-- PART 2: PROVIDERS MATRIX -->
+  <div class="sec-lbl">
+    <h2>2. Матрица провайдеров данных: что закупаем / берём, на каком шаге, для чего и приоритет</h2>
+    <span>Принцип: трафик у 2ГИС не покупаем (это синтетика); Яндекс/расширенный телеком — только по порогу ошибки MAPE &gt; 20–25%</span>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width:17%">Провайдер / источник</th>
+        <th style="width:27%">Какие конкретно данные нужны</th>
+        <th style="width:11%">Шаг и SLA</th>
+        <th style="width:29%">Для чего нужны в расчёте</th>
+        <th style="width:16%">Приоритет</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="prov-name">1. Внутренние «Легион»</span><span class="prov-sub">Касса + точки + камеры</span></td>
+        <td>Координаты 130+ точек, факт выручки/чеков по часам (6–12 мес.); <b>2 дня видео с уличных камер 10–15 точек</b> (автоподсчёт YOLO)</td>
+        <td><b>Шаги 1, 2, 3</b><br>SLA: 1 раз/мес.</td>
+        <td>Обучение «сильные vs слабые точки», слепой тест <i>Leave-One-Store-Out</i>, <b>калибровка тротуара у входа без замерщиков</b></td>
+        <td><span class="tag tag-req">ОБЯЗАТЕЛЬНО (0 $)</span></td>
+      </tr>
+      <tr>
+        <td><span class="prov-name">2. 2ГИС (3 таблицы)</span><span class="prov-sub">БЕЗ слоя трафика!</span></td>
+        <td>(1) <b>Здания</b>: этажи, кол-во квартир, год постройки; (2) <b>Организации</b>: алко, ритейл, HoReCa; (3) <b>Стоп-объекты</b>: школы, вузы, мечети</td>
+        <td><b>Шаги 2, 3, 5</b><br>SLA: 1 раз/кв.</td>
+        <td>Закрывает слепые пятна OSM (махалли и новостройки), даёт переход на сетку <b>H3 res-9 (175 м)</b> и авто-фильтр по закону РУз</td>
+        <td><span class="tag tag-req">ОБЯЗАТЕЛЬНО</span><br><span class="tag tag-no" style="margin-top:3px">Трафик 2ГИС — НЕ БРАТЬ</span></td>
+      </tr>
+      <tr>
+        <td><span class="prov-name">3. Uzcard / Humo</span><span class="prov-sub">Транзакции по H3</span></td>
+        <td>Агрегированные по H3 обороты, число транзакций и средний чек по MCC (алкоголь, супермаркеты, HoReCa) за 3–6 мес.</td>
+        <td><b>Шаги 2, 3, 5</b><br>SLA: 1 раз/кв.</td>
+        <td>Реальный платёжеспособный спрос и объём рынка в каждой ячейке — напрямую отличает богатые массивы от «пустых»</td>
+        <td><span class="tag tag-req">ОБЯЗАТЕЛЬНО</span></td>
+      </tr>
+      <tr>
+        <td><span class="prov-name">4. Телеком (Beeline / Ucell)</span><span class="prov-sub">Big Data / Geoanalytics</span></td>
+        <td><b>Пилот:</b> выгрузка по <b>30–50 полигонам H3</b> за 1 мес. (будни/вых × 3 слота): ночное/дневное население, уникальные проходящие, доля 21–55 лет, ARPU</td>
+        <td><b>Шаги 2–3</b><br>Опц.: весь город</td>
+        <td>Калибровка масштаба модели трафика v3 <b>без ручных замерщиков</b> + учёт реального ночного населения (арендаторы, многосемейные дворы)</td>
+        <td><span class="tag tag-hyb">30–50 H3: ОБЯЗАТЕЛЬНО</span><br><span class="tag tag-opt" style="margin-top:3px">Весь город: ОПЦИОНАЛЬНО</span></td>
+      </tr>
+      <tr>
+        <td><span class="prov-name">5. OLX / Uybor</span><span class="prov-sub">Недвижимость и аренда</span></td>
+        <td>Объявления по координатам: ставки аренды 2к жилья и коммерческих помещений (1-я линия), цены продажи $/м²</td>
+        <td><b>Шаги 1, 5</b><br>SLA: 1 раз/мес.</td>
+        <td>Точный микро-прокси платёжеспособности жильцов + ориентир арендной нагрузки при отборе помещений и P&amp;L (Фаза 2)</td>
+        <td><span class="tag tag-req">ОБЯЗАТЕЛЬНО (парсинг)</span></td>
+      </tr>
+      <tr>
+        <td><span class="prov-name">6. Яндекс / Geointellect.uz</span><span class="prov-sub">GPS-треки и пробки</span></td>
+        <td>Живые GPS-агрегаты активности по 30–50 локациям (или H3 res-9) + фактические скорости/пробки на 30 магистралях</td>
+        <td><b>Шаг 3</b><br>По триггеру</td>
+        <td>Доуточнение авто- и транзитного трафика у магистралей/развязок — подключаем <b>только если ошибка MAPE &gt; 20–25%</b> на транзитных точках</td>
+        <td><span class="tag tag-opt">ОПЦИОНАЛЬНО (по MAPE)</span></td>
+      </tr>
+      <tr>
+        <td><span class="prov-name">7. Открытые + Перепись-2026</span><span class="prov-sub">OSM, WorldPop, stat.uz</span></td>
+        <td>Граф дорог и POI (OSM), демография 12 районов (siat.stat.uz) + по мере выхода таблицы переписи-2026 (опц. запрос по 585 махаллям)</td>
+        <td><b>Шаг 1</b><br>Обн.: по выходу</td>
+        <td>Базовый бесплатный каркас улиц и эталонный баланс населения города для калибровки весов 2ГИС и телекома</td>
+        <td><span class="tag tag-req">База: ОБЯЗ. (0 $)</span><br><span class="tag tag-opt" style="margin-top:3px">585 махаллей: ОПЦ.</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="foot">
+    <div>Геоаналитика локаций Ташкента · Демо-пакет для «Легион» (v3.3)</div>
+    <div>Критерий перехода к Фазе 2 и закупке опциональных данных — слепой тест Leave-One-Store-Out на действующей сети</div>
+  </div>
+</div>
+
+</body>
+</html>
