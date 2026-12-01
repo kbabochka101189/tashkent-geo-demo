@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Предварительный Long-List Ташкента («Легион») — Слайд 2</title>
+<style>
+  :root {
+    --bg: #f1f5f9;
+    --slide: #ffffff;
+    --ink: #0f172a;
+    --muted: #475569;
+    --line: #cbd5e1;
+    --soft: #f8fafc;
+    --blue: #1d4ed8;
+    --blue-bg: #eff6ff;
+    --rose: #be123c;
+    --rose-bg: #fff1f2;
+    --green: #047857;
+    --green-bg: #ecfdf5;
+    --amber: #b45309;
+    --amber-bg: #fffbeb;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+  .toolbar {
+    width: 100%;
+    max-width: 1560px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .tbtn {
+    background: #0f172a;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .tbtn.sec { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+  .tbtn:hover { opacity: 0.9; }
+
+  .slide {
+    width: 100%;
+    max-width: 1560px;
+    background: var(--slide);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 18px 22px 16px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  }
+
+  .hdr {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 2px solid #0f172a;
+    padding-bottom: 9px;
+    margin-bottom: 12px;
+    gap: 14px;
+  }
+  .hdr-left h1 {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    line-height: 1.18;
+  }
+  .hdr-left p {
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-top: 3px;
+  }
+  .hdr-pills { display: flex; gap: 6px; flex-shrink: 0; flex-wrap: wrap; justify-content: flex-end; }
+  .pill { font-size: 10.5px; font-weight: 700; padding: 4px 9px; border-radius: 999px; border: 1px solid transparent; white-space: nowrap; }
+  .pill-green { background: var(--green-bg); color: var(--green); border-color: #a7f3d0; }
+  .pill-amber { background: var(--amber-bg); color: var(--amber); border-color: #fde68a; }
+  .pill-blue { background: var(--blue-bg); color: var(--blue); border-color: #bfdbfe; }
+
+  /* 3-Column Scenario Grid */
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+  @media (max-width: 1150px) { .grid-3 { grid-template-columns: 1fr; } }
+
+  .col {
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--green);
+    border-radius: 10px;
+    background: var(--soft);
+    padding: 10px 11px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .col.mid { border-top-color: var(--amber); }
+  .col.share { border-top-color: var(--blue); }
+
+  .col-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+  .col-title { font-size: 13.5px; font-weight: 800; color: var(--ink); line-height: 1.2; }
+  .col-sub { font-size: 10.3px; color: var(--muted); margin-top: 2px; line-height: 1.3; }
+  .col-cnt {
+    font-family: var(--mono);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 3px 7px;
+    border-radius: 6px;
+    background: #fff;
+    border: 1px solid var(--line);
+    color: var(--ink);
+    white-space: nowrap;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 10.3px;
+    line-height: 1.28;
+    background: #fff;
+    border-radius: 7px;
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+  }
+  thead th {
+    background: #0f172a;
+    color: #fff;
+    padding: 5.5px 6px;
+    font-size: 9.4px;
+    font-weight: 700;
+    text-align: left;
+  }
+  thead th.num, tbody td.num { text-align: right; font-family: var(--mono); white-space: nowrap; }
+  tbody td {
+    padding: 5.5px 6px;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: middle;
+    color: #1e293b;
+  }
+  tbody tr:nth-child(even) td { background: #f8fafc; }
+  tbody tr:last-child td { border-bottom: none; }
+  .rk {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 18px; height: 18px; border-radius: 4px;
+    background: #e2e8f0; color: #0f172a; font-weight: 800; font-size: 9.5px; font-family: var(--mono);
+  }
+  .rk.top { background: #0f172a; color: #fff; }
+  .col.share .rk.top { background: var(--blue); color: #fff; }
+  .col.mid .rk.top { background: var(--amber); color: #fff; }
+  .col.new .rk.top { background: var(--green); color: #fff; }
+
+  .loc-main { font-weight: 750; color: var(--ink); font-size: 10.5px; }
+  .loc-sub { font-size: 9.3px; color: var(--muted); display: block; }
+  .sc { font-weight: 800; color: var(--ink); }
+  .lc {
+    display: inline-block; padding: 1.5px 5px; border-radius: 4px;
+    font-size: 9.5px; font-weight: 700; font-family: var(--mono);
+    background: #f1f5f9; color: #334155;
+  }
+  .lc-hot { background: #dbeafe; color: #1e40af; }
+  .lc-zero { background: #dcfce7; color: #166534; }
+
+  /* Bottom verification bar */
+  .next-bar {
+    background: linear-gradient(90deg, #f8fafc 0%, #eff6ff 55%, #fff1f2 100%);
+    border: 1px solid var(--line);
+    border-left: 4px solid #0f172a;
+    border-radius: 9px;
+    padding: 9px 13px;
+    display: grid;
+    grid-template-columns: 220px repeat(4, 1fr);
+    gap: 12px;
+    align-items: center;
+    font-size: 10.2px;
+    line-height: 1.32;
+  }
+  @media (max-width: 1050px) { .next-bar { grid-template-columns: 1fr; } }
+  .nb-title { font-size: 11.2px; font-weight: 800; color: var(--ink); }
+  .nb-sub { font-size: 9.6px; color: var(--muted); }
+  .nb-item b { color: var(--ink); display: block; margin-bottom: 1px; }
+
+  .foot {
+    margin-top: 9px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 9.5px;
+    color: var(--muted);
+    border-top: 1px solid #e2e8f0;
+    padding-top: 6px;
+  }
+
+  @media print {
+    @page { size: A4 landscape; margin: 6mm; }
+    body { background: #fff; padding: 0; }
+    .toolbar { display: none !important; }
+    .slide { border: none; box-shadow: none; padding: 4px 6px; max-width: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <div><b>Слайд 2 из 2 · Предварительный Long-List Ташкента (16:9)</b> · расчёт по открытым данным до загрузки 2ГИС, Uzcard и кассы сети</div>
+  <div style="display:flex;gap:8px">
+    <a class="tbtn sec" href="roadmap-slide.html" style="border-color:#1d4ed8;color:#1d4ed8">← Слайд 1: План и провайдеры</a>
+    <a class="tbtn sec" href="index.html">Интерактивная карта</a>
+    <button class="tbtn" onclick="window.print()">Печать / PDF</button>
+  </div>
+</div>
+
+<div class="slide">
+  <div class="hdr">
+    <div class="hdr-left">
+      <h1>Предварительный Long-List Ташкента: Топ-10 зон по каждому из 3 сценариев развития</h1>
+      <p>Зоны шаговой доступности (~460 м, ≥3 тыс. жителей), отобранные открытой моделью без учёта продуктовых супермаркетов (якорь трафика). Все зоны можно посмотреть и кликнуть на интерактивной карте</p>
+    </div>
+    <div class="hdr-pills">
+      <span class="pill pill-green">А. Нет Легиона: 259 зон</span>
+      <span class="pill pill-amber">Б. Мало конк.: 292 зоны</span>
+      <span class="pill pill-blue">В. Захват доли: 25 зон</span>
+    </div>
+  </div>
+
+  <div class="grid-3">
+    <!-- SCENARIO A -->
+    <div class="col new">
+      <div class="col-head">
+        <div>
+          <div class="col-title">А. «Нет Легиона» (0 своих точек)</div>
+          <div class="col-sub">Чистое географическое расширение сети в неохваченные зоны</div>
+        </div>
+        <span class="col-cnt">Топ-10 из 259</span>
+      </div>
+      <table>
+        <thead>
+          <tr><th style="width:24px">#</th><th>Массив / улица (район)</th><th class="num">Балл</th><th class="num">Жит.</th><th class="num">Лег/Конк</th><th class="num">Аренда</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="rk top">1</span></td><td><span class="loc-main">Ц-2 / Алайский</span><span class="loc-sub">ул. А. Кадыри · Юнусабадский</span></td><td class="num sc">92.2</td><td class="num">13.2к</td><td class="num"><span class="lc lc-zero">0 / 1</span></td><td class="num">$950</td></tr>
+          <tr><td><span class="rk top">2</span></td><td><span class="loc-main">Tashkent City</span><span class="loc-sub">ул. Яланкар · Шайхантахурский</span></td><td class="num sc">87.5</td><td class="num">36.1к</td><td class="num"><span class="lc lc-zero">0 / 0</span></td><td class="num">$1 020</td></tr>
+          <tr><td><span class="rk top">3</span></td><td><span class="loc-main">Чорсу / Старый город</span><span class="loc-sub">ул. Фуркат · Шайхантахурский</span></td><td class="num sc">86.4</td><td class="num">16.6к</td><td class="num"><span class="lc lc-zero">0 / 1</span></td><td class="num">$800</td></tr>
+          <tr><td><span class="rk">4</span></td><td><span class="loc-main">Новза / М. Улугбек</span><span class="loc-sub">ул. Мукими · Чиланзарский</span></td><td class="num sc">84.4</td><td class="num">23.7к</td><td class="num"><span class="lc lc-hot">0 / 5</span></td><td class="num">$750</td></tr>
+          <tr><td><span class="rk">5</span></td><td><span class="loc-main">Tashkent City (юг)</span><span class="loc-sub">ул. Алмазар · Шайхантахурский</span></td><td class="num sc">81.5</td><td class="num">11.0к</td><td class="num"><span class="lc lc-zero">0 / 0</span></td><td class="num">$1 190</td></tr>
+          <tr><td><span class="rk">6</span></td><td><span class="loc-main">Сеул Мун / Бешагач</span><span class="loc-sub">ул. Фуркат · Чиланзарский</span></td><td class="num sc">78.9</td><td class="num">7.1к</td><td class="num"><span class="lc lc-zero">0 / 1</span></td><td class="num">$1 060</td></tr>
+          <tr><td><span class="rk">7</span></td><td><span class="loc-main">Mirabad Ave / Шевченко</span><span class="loc-sub">пр. А. Тимура · Мирабадский</span></td><td class="num sc">76.8</td><td class="num">7.9к</td><td class="num"><span class="lc lc-zero">0 / 1</span></td><td class="num">$1 010</td></tr>
+          <tr><td><span class="rk">8</span></td><td><span class="loc-main">Себзар / Ганга</span><span class="loc-sub">ул. А. Кадыри · Шайхантахурский</span></td><td class="num sc">73.6</td><td class="num">16.2к</td><td class="num"><span class="lc lc-zero">0 / 0</span></td><td class="num">$800</td></tr>
+          <tr><td><span class="rk">9</span></td><td><span class="loc-main">Mirabad Ave (центр)</span><span class="loc-sub">пр. А. Тимура · Мирабадский</span></td><td class="num sc">69.9</td><td class="num">8.9к</td><td class="num"><span class="lc">0 / 2</span></td><td class="num">$990</td></tr>
+          <tr><td><span class="rk">10</span></td><td><span class="loc-main">Ш. Руставели / Башлык</span><span class="loc-sub">ул. Кулалтурпак · Яккасарайский</span></td><td class="num sc">64.5</td><td class="num">11.5к</td><td class="num"><span class="lc lc-hot">0 / 3</span></td><td class="num">$820</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- SCENARIO B -->
+    <div class="col mid">
+      <div class="col-head">
+        <div>
+          <div class="col-title">Б. «Мало конкурентов» (≤2 Лег. / ≤2 конк.)</div>
+          <div class="col-sub">Высокий спрос без перегрева конкуренцией (включая центр и Сквер)</div>
+        </div>
+        <span class="col-cnt">Топ-10 из 292</span>
+      </div>
+      <table>
+        <thead>
+          <tr><th style="width:24px">#</th><th>Массив / улица (район)</th><th class="num">Балл</th><th class="num">Жит.</th><th class="num">Лег/Конк</th><th class="num">Аренда</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="rk top">1</span></td><td><span class="loc-main">Ц-2 / Алайский</span><span class="loc-sub">ул. А. Кадыри · Юнусабадский</span></td><td class="num sc">92.2</td><td class="num">13.2к</td><td class="num"><span class="lc lc-zero">0 / 1</span></td><td class="num">$950</td></tr>
+          <tr><td><span class="rk top">2</span></td><td><span class="loc-main">Ц-1 / Сквер / Бродвей</span><span class="loc-sub">ул. М. Ганди · Мирзо-Улугбекский</span></td><td class="num sc">92.2</td><td class="num">19.4к</td><td class="num"><span class="lc">2 / 2</span></td><td class="num">$950</td></tr>
+          <tr><td><span class="rk top">3</span></td><td><span class="loc-main">Сквер (центр)</span><span class="loc-sub">Сквер · Мирзо-Улугбекский</span></td><td class="num sc">90.8</td><td class="num">7.4к</td><td class="num"><span class="lc">1 / 2</span></td><td class="num">$1 020</td></tr>
+          <tr><td><span class="rk">4</span></td><td><span class="loc-main">Tashkent City</span><span class="loc-sub">ул. Яланкар · Шайхантахурский</span></td><td class="num sc">87.5</td><td class="num">36.1к</td><td class="num"><span class="lc lc-zero">0 / 0</span></td><td class="num">$1 020</td></tr>
+          <tr><td><span class="rk">5</span></td><td><span class="loc-main">Чорсу / Старый город</span><span class="loc-sub">ул. Фуркат · Шайхантахурский</span></td><td class="num sc">86.4</td><td class="num">16.6к</td><td class="num"><span class="lc lc-zero">0 / 1</span></td><td class="num">$800</td></tr>
+          <tr><td><span class="rk">6</span></td><td><span class="loc-main">Tashkent City (юг)</span><span class="loc-sub">ул. Алмазар · Шайхантахурский</span></td><td class="num sc">81.5</td><td class="num">11.0к</td><td class="num"><span class="lc lc-zero">0 / 0</span></td><td class="num">$1 190</td></tr>
+          <tr><td><span class="rk">7</span></td><td><span class="loc-main">Сеул Мун / Бешагач</span><span class="loc-sub">ул. Фуркат · Чиланзарский</span></td><td class="num sc">78.9</td><td class="num">7.1к</td><td class="num"><span class="lc lc-zero">0 / 1</span></td><td class="num">$1 060</td></tr>
+          <tr><td><span class="rk">8</span></td><td><span class="loc-main">Mirabad Ave / Шевченко</span><span class="loc-sub">пр. А. Тимура · Мирабадский</span></td><td class="num sc">76.8</td><td class="num">7.9к</td><td class="num"><span class="lc lc-zero">0 / 1</span></td><td class="num">$1 010</td></tr>
+          <tr><td><span class="rk">9</span></td><td><span class="loc-main">Себзар / Ганга</span><span class="loc-sub">ул. А. Кадыри · Шайхантахурский</span></td><td class="num sc">73.6</td><td class="num">16.2к</td><td class="num"><span class="lc lc-zero">0 / 0</span></td><td class="num">$800</td></tr>
+          <tr><td><span class="rk">10</span></td><td><span class="loc-main">Mirabad Ave (центр)</span><span class="loc-sub">пр. А. Тимура · Мирабадский</span></td><td class="num sc">69.9</td><td class="num">8.9к</td><td class="num"><span class="lc">0 / 2</span></td><td class="num">$990</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- SCENARIO C -->
+    <div class="col share">
+      <div class="col-head">
+        <div>
+          <div class="col-title">В. «Захват доли» (0–1 Лег. / ≥3 конк.)</div>
+          <div class="col-sub">Доказанно огромный рынок — забираем долю у мелких алкомаркетов</div>
+        </div>
+        <span class="col-cnt">Топ-10 из 25</span>
+      </div>
+      <table>
+        <thead>
+          <tr><th style="width:24px">#</th><th>Массив / улица (район)</th><th class="num">Балл</th><th class="num">Жит.</th><th class="num">Лег/Конк</th><th class="num">Аренда</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="rk top">1</span></td><td><span class="loc-main">Госпитальный / Ойбек ★</span><span class="loc-sub">ул. Айбек · Мирабадский (№1 в городе)</span></td><td class="num sc">94.6</td><td class="num">18.9к</td><td class="num"><span class="lc lc-hot">1 / 9</span></td><td class="num">$1 010</td></tr>
+          <tr><td><span class="rk top">2</span></td><td><span class="loc-main">Новза / М. Улугбек</span><span class="loc-sub">ул. Мукими · Чиланзарский</span></td><td class="num sc">84.4</td><td class="num">23.7к</td><td class="num"><span class="lc lc-hot">0 / 5</span></td><td class="num">$750</td></tr>
+          <tr><td><span class="rk top">3</span></td><td><span class="loc-main">Юнусабад кв. 8–14 / Мега</span><span class="loc-sub">пр. А. Тимура · Юнусабадский</span></td><td class="num sc">82.5</td><td class="num">23.2к</td><td class="num"><span class="lc lc-hot">1 / 4</span></td><td class="num">$700</td></tr>
+          <tr><td><span class="rk">4</span></td><td><span class="loc-main">Госпитальный (юг)</span><span class="loc-sub">Малая кольцевая · Мирабадский</span></td><td class="num sc">75.8</td><td class="num">13.2к</td><td class="num"><span class="lc lc-hot">1 / 4</span></td><td class="num">$950</td></tr>
+          <tr><td><span class="rk">5</span></td><td><span class="loc-main">Буюк Ипак Йули</span><span class="loc-sub">пр. Мустакиллик · Мирзо-Улугбекский</span></td><td class="num sc">67.4</td><td class="num">12.8к</td><td class="num"><span class="lc lc-hot">1 / 3</span></td><td class="num">$820</td></tr>
+          <tr><td><span class="rk">6</span></td><td><span class="loc-main">Ш. Руставели / Башлык</span><span class="loc-sub">ул. Кулалтурпак · Яккасарайский</span></td><td class="num sc">64.5</td><td class="num">11.5к</td><td class="num"><span class="lc lc-hot">0 / 3</span></td><td class="num">$820</td></tr>
+          <tr><td><span class="rk">7</span></td><td><span class="loc-main">Чорсу (запад)</span><span class="loc-sub">ул. Сакичмон · Шайхантахурский</span></td><td class="num sc">60.9</td><td class="num">24.1к</td><td class="num"><span class="lc lc-hot">0 / 3</span></td><td class="num">$710</td></tr>
+          <tr><td><span class="rk">8</span></td><td><span class="loc-main">Чиланзар Ц / кв. 1–6</span><span class="loc-sub">ул. Чиланзарская · Чиланзарский</span></td><td class="num sc">57.7</td><td class="num">24.3к</td><td class="num"><span class="lc lc-hot">1 / 9</span></td><td class="num">$700</td></tr>
+          <tr><td><span class="rk">9</span></td><td><span class="loc-main">Буюк Ипак Йули (восток)</span><span class="loc-sub">ул. Чуст · Мирзо-Улугбекский</span></td><td class="num sc">57.2</td><td class="num">12.5к</td><td class="num"><span class="lc lc-hot">1 / 4</span></td><td class="num">$750</td></tr>
+          <tr><td><span class="rk">10</span></td><td><span class="loc-main">Учтепа / Фархадский</span><span class="loc-sub">ул. Фархадская · Учтепинский</span></td><td class="num sc">55.5</td><td class="num">18.1к</td><td class="num"><span class="lc lc-hot">1 / 4</span></td><td class="num">$540</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- BOTTOM: WHAT WE VALIDATE BEFORE SHORT-LIST -->
+  <div class="next-bar">
+    <div>
+      <div class="nb-title">Как Long-List (30–50 зон) станет Short-List (5–10 точек)</div>
+      <div class="nb-sub">4 проверки на Шагах 2–4 пилота</div>
+    </div>
+    <div class="nb-item"><b>1. Полная база «Легиона»</b>Сверяем все 130+ точек сети и их фактическую выручку — убираем зоны, где точка уже есть, но не отмечена в открытых картах.</div>
+    <div class="nb-item"><b>2. Жильё 2ГИС + Uzcard</b>Уточняем число квартир в махаллях и новостройках (микрозоны 175 м) и проверяем реальный денежный оборот района.</div>
+    <div class="nb-item"><b>3. Стоп-объекты по закону РУз</b>Автоматическая проверка расстояния до школ, вузов и мечетей — часть центров и Старого города отсеется по регламенту.</div>
+    <div class="nb-item"><b>4. Выезд и 1-я линия</b>Проверка конкретных фасадов, парковки, ставок аренды от брокеров и допустимого расстояния до ближайшего «Легиона».</div>
+  </div>
+
+  <div class="foot">
+    <div>Выбор локаций в Ташкенте · Демо-пакет для «Легион» · Слайд 2 из 2</div>
+    <div>Аренда указана по 2-комн. квартирам массива (прокси платежеспособности) · Точные ставки коммерции проверяются на Шаге 4</div>
+  </div>
+</div>
+
+</body>
+</html>
