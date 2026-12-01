@@ -69,7 +69,7 @@
     background: var(--slide);
     border: 1px solid var(--line);
     border-radius: 14px;
-    padding: 18px 22px 16px;
+    padding: 14px 20px 13px;
     box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
   }
 
@@ -79,21 +79,21 @@
     justify-content: space-between;
     align-items: flex-start;
     border-bottom: 2px solid #0f172a;
-    padding-bottom: 9px;
-    margin-bottom: 11px;
+    padding-bottom: 7px;
+    margin-bottom: 9px;
     gap: 14px;
   }
   .hdr-left h1 {
-    font-size: 20px;
+    font-size: 19px;
     font-weight: 800;
     letter-spacing: -0.02em;
     color: var(--ink);
-    line-height: 1.18;
+    line-height: 1.16;
   }
   .hdr-left p {
-    font-size: 11.5px;
+    font-size: 11px;
     color: var(--muted);
-    margin-top: 3px;
+    margin-top: 2px;
   }
   .hdr-pills {
     display: flex;
@@ -214,39 +214,69 @@
     border: 1px solid #fecdd3;
     border-left: 4px solid var(--rose);
     border-radius: 8px;
-    padding: 7px 11px;
+    padding: 6px 10px;
     display: grid;
     grid-template-columns: 230px 1.2fr 1fr 0.9fr;
     gap: 12px;
     align-items: center;
-    margin-bottom: 12px;
-    font-size: 10.2px;
-    line-height: 1.3;
+    margin-bottom: 9px;
+    font-size: 10px;
+    line-height: 1.28;
   }
   @media (max-width: 1000px) { .phase2 { grid-template-columns: 1fr; } }
-  .p2-title { font-size: 11.2px; font-weight: 800; color: var(--rose); }
-  .p2-sub { font-size: 9.8px; color: var(--muted); }
+  .p2-title { font-size: 11px; font-weight: 800; color: var(--rose); }
+  .p2-sub { font-size: 9.5px; color: var(--muted); }
+
+  /* Preliminary Long-List 3-column strip */
+  .ll-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 9px;
+  }
+  @media (max-width: 980px) { .ll-grid { grid-template-columns: 1fr; } }
+  .ll-card {
+    border: 1px solid var(--line);
+    border-left: 3.5px solid var(--green);
+    border-radius: 8px;
+    background: #f8fafc;
+    padding: 6px 9px;
+    font-size: 9.8px;
+    line-height: 1.32;
+    color: #334155;
+  }
+  .ll-card.c-mid { border-left-color: var(--amber); }
+  .ll-card.c-share { border-left-color: var(--blue); }
+  .ll-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 3px;
+  }
+  .ll-title { font-size: 10.6px; font-weight: 800; color: var(--ink); }
+  .ll-badge { font-size: 9px; font-weight: 700; color: var(--muted); }
+  .ll-card b { color: var(--ink); }
 
   /* Providers Table */
   table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 10.3px;
-    line-height: 1.3;
+    font-size: 9.9px;
+    line-height: 1.26;
   }
   thead th {
     background: #0f172a;
     color: #fff;
     text-align: left;
-    padding: 6px 8px;
-    font-size: 9.8px;
+    padding: 5px 8px;
+    font-size: 9.5px;
     font-weight: 700;
     letter-spacing: 0.02em;
   }
   thead th:first-child { border-radius: 6px 0 0 0; }
   thead th:last-child { border-radius: 0 6px 0 0; }
   tbody td {
-    padding: 5.5px 8px;
+    padding: 4.5px 8px;
     border-bottom: 1px solid #e2e8f0;
     vertical-align: top;
     color: #1e293b;
@@ -389,9 +419,30 @@
     <div><b>Данные и ресурсы:</b> параметры помещений + P&amp;L действующей сети · Аналитик + Финансовый блок «Легиона».</div>
   </div>
 
-  <!-- PART 2: PROVIDERS MATRIX -->
+  <!-- PART 2: PRELIMINARY LONG-LIST -->
   <div class="sec-lbl">
-    <h2>2. Провайдеры данных: что закупаем / берём, на каком шаге, для чего и приоритет</h2>
+    <h2>2. Предварительный Long-List (примеры топ-районов и зон Ташкента из открытой модели)</h2>
+    <span>Уточняется на Шагах 1–3 после загрузки полной базы «Легиона», зданий 2ГИС, Uzcard и проверки школ/мечетей</span>
+  </div>
+
+  <div class="ll-grid">
+    <div class="ll-card">
+      <div class="ll-head"><span class="ll-title">А. «Нет Легиона» (0 своих точек)</span><span class="ll-badge">Новое расширение</span></div>
+      <b>Ц-2 / Алайский</b> (ул. А. Кадыри, 0/1, $950) · <b>Tashkent City</b> (Яланкар и Алмазар, 0/0, $1 020–1 190) · <b>Чорсу / Старый город</b> (Фуркат, 0/1, $800) · <b>Сеул Мун / Бешагач</b> (0/1, $1 060) · <b>Mirabad Ave / Шевченко</b> (А. Тимура, 0/1, $1 010)
+    </div>
+    <div class="ll-card c-mid">
+      <div class="ll-head"><span class="ll-title">Б. «Мало конкурентов» (≤2 Лег. / ≤2 конк.)</span><span class="ll-badge">Баланс спроса</span></div>
+      <b>Ц-1 / Сквер / Бродвей</b> (М. Ганди 2/2 и Сквер 1/2, $950–1 020) · <b>Ц-2 / Алайский</b> (0/1) · <b>Tashkent City</b> (0/0) · <b>Себзар / Ганга</b> (А. Кадыри, 0/0, $800) · <b>Новомосковская</b> (К. Ниязова, 1/1, $880)
+    </div>
+    <div class="ll-card c-share">
+      <div class="ll-head"><span class="ll-title">В. «Захват доли» (0–1 Лег. / ≥3 конк.)</span><span class="ll-badge">Горячие кластеры</span></div>
+      <b>Госпитальный / Ойбек</b> (ул. Айбек — №1 в городе, 1/9, $1 010; + МКАД 1/4) · <b>Новза / М. Улугбек</b> (Мукими, 0/5, $750) · <b>Юнусабад кв. 8–14 / Мега</b> (1/4, $700) · <b>Буюк Ипак Йули</b> (1/3, $820) · <b>Ш. Руставели / Башлык</b> (0/3, $820)
+    </div>
+  </div>
+
+  <!-- PART 3: PROVIDERS MATRIX -->
+  <div class="sec-lbl">
+    <h2>3. Провайдеры данных: что закупаем / берём, на каком шаге, для чего и приоритет</h2>
     <span>Принцип: трафик у 2ГИС не покупаем (это расчётная модель); Яндекс / расширенный телеком — только если ошибка прогноза &gt; 20–25%</span>
   </div>
 
